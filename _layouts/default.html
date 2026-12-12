@@ -1,11 +1,12 @@
----
----
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 {% include header.html %}
-
-<body>
+<body id="top">
+  <canvas class="dots" aria-hidden="true"></canvas>
+  {% include navbar.html %}
+  <main>
     {{ content }}
+  </main>
+  {% include footer.html %}
 </body>
-
 </html>

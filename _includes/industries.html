@@ -1,0 +1,11 @@
+<section class="container section" id="industries">
+  {% include section-heading.html eyebrow="Sectors I have worked with" title="Industries" %}
+  <div class="industries">
+    {% for item in site.data.industries %}
+    <div class="card industry reveal">
+      <i class="fa-solid {{ item.icon }}" aria-hidden="true"></i>
+      <h3>{{ item.name }}</h3>
+    </div>
+    {% endfor %}
+  </div>
+</section>

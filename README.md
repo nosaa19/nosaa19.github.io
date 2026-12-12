@@ -8,9 +8,7 @@ This is a Jekyll website template designed for Pre Fellowship Fellows. This will
 
 * Easy setup with .yml, .sass and css variables
 * Projects showcase
-* Google Analytics integration
-* GitHub stats and MUL integration
-* Links to your Twitter, GitHub and LinkedIn
+* Links to your GitHub and LinkedIn
 * Downloadable Resume
 * Dark mode
 * Lighthouse Automated Auditing
@@ -27,7 +25,7 @@ This is a Jekyll website template designed for Pre Fellowship Fellows. This will
 ├── assets                      # Tools, utilities and resume storage
 │   ├── css                     # Configure your UI Colors
 │   ├── img                     # Configurable and stored images
-│   └── js                      # dark mode file
+│   └── js                      # theme, menu and animations
 ├── projects                    # Cards container project section
 ├── _config.yml                 # Configure your information
 ├── .gitignore
@@ -50,6 +48,24 @@ This is a Jekyll website template designed for Pre Fellowship Fellows. This will
     1. Change `url` to the URL you'll be hosting it at
     2. Make sure it has the /
 3. Use something like Netlify or GitHub Pages to deploy (note, this only works on username.github.io, not username.github.io/repo-name)
+
+## Where the content lives
+
+| Section on the page | File |
+| --- | --- |
+| Name, role, email, social links | `_config.yml` |
+| Hero tagline and About me | `_data/about.yml` |
+| Stat cards | `_data/stats.yml` |
+| Industries | `_data/industries.yml` |
+| What I Do | `_data/services.yml` |
+| Practical Skills | `_data/skills.yml` (logos in `assets/img/skills`) |
+| My Projects | `_data/projects.yml` (screenshots in `assets/img/projects`) |
+| My Journey, company marquee | `_data/experience.yml`, `_data/education.yml` |
+
+Colours and fonts are variables in `_sass/_tokens.scss`.
+
+The layout is inspired by [Arjad Gohar's portfolio](https://arjad-portfolio.netlify.app/).
+Skill logos are from [Devicon](https://devicon.dev) (MIT).
 
 ## Add your portfolio
 

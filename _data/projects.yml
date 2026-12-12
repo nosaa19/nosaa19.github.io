@@ -3,6 +3,8 @@
   date: "2024 – Present"
   page-name: project
   external_link: https://www.coffeemobile.au
+  image: coffee-mobile.jpg
+  tags: [Python, FastAPI, Vue.js, Quasar]
   id: 1
   summary: >-
     Australia's only mobile plan that comes with free coffee. No lock-in contracts, no speed caps,
@@ -14,6 +16,8 @@
   date: "2024 – Present"
   page-name: project
   external_link: https://apply.etel.com.au/travelesim
+  image: travel-esim.jpg
+  tags: [Python, FastAPI, PostgreSQL, Vue.js, Quasar]
   id: 2
   summary: >-
     International data eSIM covering 200+ countries and regions — no physical SIM needed.

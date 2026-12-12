@@ -1,0 +1,8 @@
+<section class="container stats" aria-label="Highlights">
+  {% for item in site.data.stats %}
+  <div class="card stat reveal">
+    <strong>{{ item.value }}</strong>
+    <span>{{ item.label }}</span>
+  </div>
+  {% endfor %}
+</section>

@@ -1,0 +1,11 @@
+<section class="container section" id="skills">
+  {% include section-heading.html eyebrow="Explore my" title="Practical Skills" %}
+  <ul class="skills">
+    {% for item in site.data.skills %}
+    <li class="reveal">
+      <span class="logo-chip">{% if item.icon %}<img src="{{ '/assets/img/skills/' | append: item.icon | relative_url }}" alt="" loading="lazy" width="28" height="28">{% else %}<i class="fa-solid {{ item.fa }}" aria-hidden="true"></i>{% endif %}</span>
+      {{ item.name }}
+    </li>
+    {% endfor %}
+  </ul>
+</section>

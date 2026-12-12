@@ -1,0 +1,9 @@
+# icon: any Font Awesome 6 free icon name
+- name: Telecommunications
+  icon: fa-tower-cell
+- name: E-commerce
+  icon: fa-cart-shopping
+- name: Healthcare
+  icon: fa-heart-pulse
+- name: Banking & Manufacturing
+  icon: fa-building-columns

@@ -1,0 +1,12 @@
+<section class="band" aria-labelledby="companies-title">
+  <h2 id="companies-title">Previously worked with</h2>
+  <ul class="sr-only">{% for item in site.data.experience %}<li>{{ item.company }}</li>{% endfor %}</ul>
+  <div class="marquee" aria-hidden="true">
+    <!-- Two identical halves, so the loop point is invisible -->
+    <div class="marquee__track">
+      {% for half in (1..2) %}{% for copy in (1..3) %}{% for item in site.data.experience %}
+      <span class="company"><span class="logo-chip"><img src="{{ '/assets/img/experience/' | append: item.logo | relative_url }}" alt=""></span>{{ item.short | default: item.company }}</span>
+      {% endfor %}{% endfor %}{% endfor %}
+    </div>
+  </div>
+</section>

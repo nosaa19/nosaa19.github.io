@@ -1,0 +1,127 @@
+.timeline {
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+
+  // The line runs through the middle of the 56px logos
+  &::before {
+    content: '';
+    position: absolute;
+    top: 28px;
+    bottom: 28px;
+    left: 27px;
+    width: 2px;
+    background: linear-gradient(var(--accent), var(--border));
+  }
+
+  > li {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 1.75rem;
+    margin-bottom: 1.75rem;
+  }
+
+  .card {
+    flex: 1;
+    min-width: 0;
+    padding: 1.5rem 1.75rem;
+
+    &:hover {
+      border-color: var(--border-hover);
+    }
+  }
+
+  h3 {
+    font-size: 1.3rem;
+  }
+
+  p {
+    color: var(--muted);
+  }
+
+  details {
+    margin-top: 0.9rem;
+  }
+
+  summary {
+    width: max-content;
+    color: var(--accent-text);
+    font-size: 0.93rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .checks {
+    margin-top: 0.9rem;
+  }
+}
+
+.timeline .timeline__dates,
+.education .timeline__dates {
+  margin-bottom: 0.3rem;
+  color: var(--accent-text);
+  font-size: 0.87rem;
+  font-weight: 600;
+}
+
+.timeline__place {
+  margin: 0.2rem 0 0.75rem;
+  font-size: 0.95rem;
+}
+
+.subheading {
+  margin: 4rem 0 2rem;
+  font-size: 1.7rem;
+  text-align: center;
+}
+
+.education {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.75rem;
+  max-width: 900px;
+  margin: 0 auto;
+
+  .card {
+    display: flex;
+    gap: 1.25rem;
+    padding: 1.5rem;
+  }
+
+  h4 {
+    font-size: 1.1rem;
+  }
+
+  p {
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .education {
+    grid-template-columns: 1fr;
+  }
+
+  .timeline {
+    &::before {
+      left: 19px;
+    }
+
+    > li {
+      gap: 1rem;
+    }
+
+    .card {
+      padding: 1.25rem;
+    }
+
+    .logo-chip--lg {
+      width: 40px;
+      height: 40px;
+      padding: 5px;
+      border-radius: 10px;
+    }
+  }
+}

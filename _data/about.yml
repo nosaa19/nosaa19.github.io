@@ -1,5 +1,11 @@
 - name: Naufal Said
-  email: naufal.said19@gmail.com
+  location: Balikpapan, Indonesia
+  # The hero reads "<tagline> <one of tagline_words>", cycling through the words
+  tagline: I build
+  tagline_words:
+    - scalable microservices.
+    - LLM-powered data engines.
+    - full-stack products.
   bio1: >-
     Software engineer with over 6 years of expertise in crafting cutting-edge solutions.
     A specialist in microservice architecture and development, I thrive on unraveling complex

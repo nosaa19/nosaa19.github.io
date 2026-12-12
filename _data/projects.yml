@@ -23,3 +23,17 @@
     International data eSIM covering 200+ countries and regions — no physical SIM needed.
     Instant global connectivity for travellers. I designed the provisioning microservice
     that handles activations and top-ups through international eSIM suppliers.
+
+- title: MazeMind Arena
+  event: Personal project · In development
+  date: "2026 – Present"
+  page-name: project
+  github: https://github.com/nosaa19/mazemind-arena
+  external_link: https://mazemind.naufal-sa.id
+  image: mazemind-arena.jpg
+  tags: [JavaScript, Canvas, Web Workers, Vite]
+  id: 3
+  summary: >-
+    A browser-based maze game for learning algorithms. Students program a Runner and a team of
+    Viruses in plain JavaScript, while a Game Master runs the match live: pausing it, changing its
+    speed and redrawing the maze mid-game.

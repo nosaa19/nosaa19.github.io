@@ -403,3 +403,20 @@
     }
   }
 }
+
+// Keeps the longest skill names inside their column on narrow phones
+@media (max-width: 389px) {
+  .skills {
+    column-gap: 0.5rem;
+
+    li {
+      gap: 0.5rem;
+      font-size: clamp(0.8125rem, 4vw, 1rem);
+    }
+
+    .logo-chip {
+      width: 2rem;
+      height: 2rem;
+    }
+  }
+}

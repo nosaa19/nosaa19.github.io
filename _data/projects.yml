@@ -1,25 +1,25 @@
 - title: Coffee Mobile
   event: E.Tel Communications
-  date: "2024 – Present"
+  date: "2024 – 2026"
   page-name: project
   external_link: https://www.coffeemobile.au
   image: coffee-mobile.jpg
-  tags: [Python, FastAPI, Vue.js, Quasar]
+  tags: [Python, FastAPI, PostgreSQL, Celery]
   id: 1
   summary: >-
     Australia's only mobile plan that comes with free coffee. No lock-in contracts, no speed caps,
-    powered by Optus 4G Plus, with coffee vouchers that support local cafés. Built full-stack with
-    Python (FastAPI), Vue.js, and Quasar Framework.
+    powered by Optus 4G Plus, with coffee vouchers that support local cafés. I was the sole
+    backend engineer, building a 120+ endpoint API for the customer, partner café and admin apps.
 
 - title: Travel eSIM
   event: E.Tel Communications
-  date: "2024 – Present"
+  date: "2024 – 2026"
   page-name: project
   external_link: https://apply.etel.com.au/travelesim
   image: travel-esim.jpg
-  tags: [Python, FastAPI, PostgreSQL, Vue.js, Quasar]
+  tags: [Python, Flask, Celery, Redis, MySQL]
   id: 2
   summary: >-
     International data eSIM covering 200+ countries and regions — no physical SIM needed.
-    Instant global connectivity for travellers. Built full-stack with Python (FastAPI),
-    PostgreSQL, Vue.js, and Quasar Framework.
+    Instant global connectivity for travellers. I designed the provisioning microservice
+    that handles activations and top-ups through international eSIM suppliers.

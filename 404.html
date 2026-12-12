@@ -1,25 +1,11 @@
 ---
 permalink: /404.html
 layout: default
+title: Page not found
 ---
-
-<style type="text/css" media="screen">
-  .container {
-    margin: 10px auto;
-    max-width: 600px;
-    text-align: center;
-  }
-  h1 {
-    margin: 30px 0;
-    font-size: 4em;
-    line-height: 1;
-    letter-spacing: -1px;
-  }
-</style>
-
-<div class="container">
+<section class="hero">
   <h1>404</h1>
-
-  <p><strong>Page not found :(</strong></p>
-  <p>The requested page could not be found.</p>
-</div>
+  <p class="hero__role">Page not found</p>
+  <p class="hero__tagline">That page does not exist, or it has moved.</p>
+  <div class="hero__buttons"><a class="btn btn--filled" href="{{ '/' | relative_url }}">Back home</a></div>
+</section>

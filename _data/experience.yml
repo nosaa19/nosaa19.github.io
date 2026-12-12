@@ -1,28 +1,35 @@
 - role: Senior Software Engineer
   company: E.Tel Communications Pty Ltd
+  short: E.Tel
   dates: June 2024 – October 2026
   location: Australia (Remote)
   logo: etel.svg
-  summary: "Built Coffee Mobile and Travel eSIM for the Australian market using Python, FastAPI, Vue.js, and Quasar Framework."
+  summary: "Owned architecture, backend, integrations and DevOps end to end for two consumer mobile products, a regulatory compliance service and the team's platform tooling."
   highlights:
-    - Member of the Main IT Team; led development of two new products for the Australian market — Coffee Mobile (app.coffeemobile.au) and Travel eSIM (apply.etel.com.au/travelesim).
-    - Designed and implemented dynamic full-stack solutions using Python (FastAPI), MySQL, PostgreSQL, and Vue.js with Quasar Framework.
-    - Contributed to system scalability, reliability, and user experience using modern Agile practices.
+    - As sole backend engineer, designed and built Coffee Mobile, a mobile plan sold through partner coffee shops, with a 120+ endpoint API serving customer, partner café and admin apps (FastAPI, PostgreSQL, Celery).
+    - "Designed the eSIM provisioning microservice for Travel eSIM: activations and top-ups through international suppliers, a partner REST API, and authenticated callbacks with automatic retries to the billing system (Flask, Celery, Redis, MySQL)."
+    - As sole developer, built the integration that submits customer records to Australia's Integrated Public Number Database (IPND), with encrypted file transfer, error-file reconciliation and an admin UI (FastAPI, Celery, Vue.js).
+    - Led the 2026 build of Ward, a self-hosted observability platform with PII redaction and Slack alerts (OpenTelemetry, Grafana, Loki, Tempo, Prometheus).
+    - Built an MCP connector in TypeScript that lets developers and Claude agents investigate production logs safely, with Microsoft Entra sign-in, role-based access and per-user audit logs.
+    - Built and maintained the AI agent harness for legacy services, so Claude Code agents ship verified fixes safely.
+    - "Owned DevOps for these services: CI/CD on self-hosted runners, automatic staging deploys and Linux production hosting."
 
 - role: Senior Software Engineer
-  company: PT. Tokopedia
+  company: PT Tokopedia (now part of TikTok Shop)
+  short: Tokopedia
   dates: June 2022 – May 2024
   location: Jakarta, Indonesia
   logo: tokopedia.svg
-  summary: "Built competitive price recommendation engines using LLM models (70–80% accuracy gain); designed distributed systems with NSQ, gRPC, and Elasticsearch at scale."
+  summary: "Built price-recommendation services that benchmark products across major Indonesian marketplaces, on high-concurrency distributed systems written in Go."
   highlights:
-    - Part of the Catalog and Price Recommendation team; built competitive price suggestion engines across major Indonesian marketplaces.
-    - Designed end-to-end distributed systems leveraging NSQ, gRPC, Elasticsearch, and Redis — achieving near-100% service endpoint success rate.
-    - Developed automated data mining and recommendation engines using LLM models, improving accuracy by 70–80% per product category.
-    - Mentored junior engineers and led daily team progress reporting.
+    - Built price-recommendation services that help sellers price competitively, plus curated catalog recommendations for buyers.
+    - Designed high-concurrency distributed services in Go with gRPC, NSQ, Elasticsearch and Redis, keeping endpoint success rates near 100%.
+    - Developed automated data-mining and recommendation engines using LLMs and data-science methods, raising accuracy to 70–80% per product category.
+    - Mentored junior engineers and ran the team's daily progress reporting.
 
 - role: Software Engineer
   company: Innova Solution Taiwan, Ltd
+  short: Innova Solutions
   dates: October 2020 – May 2022
   location: Taiwan
   logo: innova.svg
@@ -33,6 +40,7 @@
 
 - role: Software Engineer
   company: PT. Besmart Global Indonesia
+  short: Besmart
   dates: August 2016 – June 2018
   location: Jakarta, Indonesia
   logo: besmart.svg

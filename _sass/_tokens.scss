@@ -1,0 +1,40 @@
+// Change the whole site's colours here.
+:root {
+  --accent: #42b883;
+  --accent-text: #42b883; // accent when used for text
+  --accent-glow: rgba(66, 184, 131, 0.35);
+  --on-accent: #07130d;
+
+  --bg: #1a1a1a;
+  --text: #ffffff;
+  --muted: rgba(255, 255, 255, 0.72);
+  --surface: rgba(40, 40, 40, 0.6);
+  --border: rgba(255, 255, 255, 0.1);
+  --border-hover: rgba(66, 184, 131, 0.5);
+  --tile: rgba(255, 255, 255, 0.1);
+  --shadow: rgba(0, 0, 0, 0.4);
+  --shine: rgba(66, 184, 131, 0.3);
+  --nav: rgba(18, 12, 38, 0.6);
+  --footer: #111111;
+
+  --font-display: 'Outfit', 'Inter', sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 20px;
+}
+
+[data-theme='light'] {
+  --accent-text: #1a7a50;
+  --accent-glow: rgba(66, 184, 131, 0.3);
+
+  --bg: #ffffff;
+  --text: #111827;
+  --muted: #4b5563;
+  --surface: rgba(255, 255, 255, 0.7);
+  --border: rgba(0, 0, 0, 0.1);
+  --border-hover: rgba(17, 24, 39, 0.3);
+  --tile: rgba(17, 24, 39, 0.06);
+  --shadow: rgba(0, 0, 0, 0.1);
+  --shine: rgba(66, 184, 131, 0.16);
+  --nav: rgba(18, 12, 38, 0.78);
+  --footer: #f1f5f9;
+}

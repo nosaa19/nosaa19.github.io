@@ -1,8 +1,15 @@
 - name: Naufal Said
-  email: naufal.said19@gmail.com
+  location: Balikpapan, Indonesia
+  # The hero reads "<tagline> <one of tagline_words>", cycling through the words
+  tagline: I build
+  tagline_words:
+    - scalable microservices.
+    - LLM-powered data engines.
+    - AI agent tooling.
+    - full-stack products.
   bio1: >-
-    Software engineer with over 6 years of expertise in crafting cutting-edge solutions.
-    A specialist in microservice architecture and development, I thrive on unraveling complex
-    challenges through a combination of data mining and insightful data analysis. With a robust
-    foundation in leadership, critical thinking, and problem-solving, I am ready to be your
-    go-to professional for navigating the intricacies of modern software development.
+    Senior software engineer with 8+ years building backend and platform systems for telecom,
+    e-commerce and healthcare. At E.Tel (Australia, remote), I designed two consumer mobile
+    products end to end, then built the team's observability platform and the AI agent tooling
+    around it. Before that, I designed high-concurrency Go microservices and LLM-powered
+    recommendation engines at Tokopedia. I hold an MSc in Computer Science from Taiwan.

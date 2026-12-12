@@ -1,0 +1,21 @@
+<section class="container section" id="services">
+  {% include section-heading.html eyebrow="Services & capabilities" title="What I Do" %}
+  <div class="services">
+    {% for item in site.data.services %}
+    <article class="card service reveal" data-expandable>
+      <header>
+        <span class="icon-tile"><i class="fa-solid {{ item.icon }}" aria-hidden="true"></i></span>
+        <h3>{{ item.title }}</h3>
+        <!-- Only shown on small screens, where cards start collapsed -->
+        <button type="button" aria-expanded="false" aria-controls="service-{{ forloop.index }}" aria-label="Show details: {{ item.title | escape }}"><i class="fa-solid fa-plus" aria-hidden="true"></i></button>
+      </header>
+      <div class="service__body" id="service-{{ forloop.index }}">
+        <p>{{ item.summary }}</p>
+        <ul class="checks">
+          {% for detail in item.details %}<li>{{ detail }}</li>{% endfor %}
+        </ul>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>

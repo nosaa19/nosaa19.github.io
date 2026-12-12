@@ -1,42 +1,39 @@
-<header class="nav-bar">
-  <nav class="navbar navbar-expand-xl navbar-light">
-    <a class="navbar-brand" href="{{ '/' | relative_url }}">
-      <div class="nav-logo">
-        <img src="{{ '/assets/img/github-propic.svg' | relative_url }}" alt="{{ site.title }}" />
-      </div>
-      <span class="brand-text">nosaa19</span>
+{% assign home = '/' | relative_url %}
+<header class="nav">
+  <nav class="nav__pill" aria-label="Main">
+    <a class="brand" href="{{ home }}">
+      <img src="{{ '/assets/img/portrait.jpg' | relative_url }}" alt="" width="38" height="38">
+      <span>{{ site.title }}</span>
     </a>
-    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarText" aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
+    <div class="nav__links">
+      <a href="{{ home }}#about">About</a>
+      <a href="{{ home }}#skills">Skills</a>
+      <a href="{{ home }}#projects">Projects</a>
+      <a href="{{ home }}#journey">Journey</a>
+      <a href="{{ '/research' | relative_url }}">Research</a>
+      <a href="{{ home }}#contact">Contact</a>
+      {% include theme-toggle.html %}
+    </div>
+    <button class="nav__menu" type="button" aria-label="Open menu" aria-controls="drawer" aria-expanded="false" data-drawer-open>
+      <i class="fa-solid fa-bars" aria-hidden="true"></i>
     </button>
-    <div class="collapse navbar-collapse" id="navbarText">
-      <ul class="navbar-nav ml-auto">
-        <li class="nav-item">
-          <a class="nav-link" href="#about">About</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#projects">Projects</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#experience">Experience</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#education">Education</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="/research">Research</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#contact">Contact Me</a>
-        </li>
-      </ul>
-    </div>
-    <div class="switch">
-      <input type="checkbox" class="switch__input ml-5 mt-5" id="Switch">
-      <label class="switch__label" for="Switch">
-        <span class="switch__indicator"></span>
-        <span class="switch__decoration"></span>
-      </label>
-    </div>
   </nav>
 </header>
+
+<!-- Outside .nav__pill: its backdrop-filter would otherwise trap position: fixed -->
+<div class="drawer-backdrop" data-drawer-close></div>
+<aside class="drawer" id="drawer" aria-label="Menu" inert>
+  <div class="drawer__head">
+    <span>{{ site.title }}</span>
+    <button type="button" aria-label="Close menu" data-drawer-close><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+  </div>
+  <nav class="drawer__links" aria-label="Mobile">
+    <a href="{{ home }}#about"><i class="fa-solid fa-user" aria-hidden="true"></i>About</a>
+    <a href="{{ home }}#skills"><i class="fa-solid fa-code" aria-hidden="true"></i>Skills</a>
+    <a href="{{ home }}#projects"><i class="fa-solid fa-briefcase" aria-hidden="true"></i>Projects</a>
+    <a href="{{ home }}#journey"><i class="fa-solid fa-route" aria-hidden="true"></i>Journey</a>
+    <a href="{{ '/research' | relative_url }}"><i class="fa-solid fa-flask" aria-hidden="true"></i>Research</a>
+    <a href="{{ home }}#contact"><i class="fa-solid fa-envelope" aria-hidden="true"></i>Contact</a>
+  </nav>
+  <div class="drawer__foot"><span>Dark mode</span>{% include theme-toggle.html %}</div>
+</aside>

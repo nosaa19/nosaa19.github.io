@@ -1,0 +1,34 @@
+# icon: file name in assets/img/skills (from devicon.dev), or
+# fa:   Font Awesome icon name, for tools without a logo there
+- { name: Go, icon: go.svg }
+- { name: Python, icon: python.svg }
+- { name: TypeScript, icon: typescript.svg }
+- { name: JavaScript, icon: javascript.svg }
+- { name: Java, icon: java.svg }
+- { name: "C#", icon: csharp.svg }
+- { name: Node.js, icon: nodejs.svg }
+- { name: Vue.js, icon: vuejs.svg }
+- { name: React, icon: react.svg }
+- { name: Angular, icon: angular.svg }
+- { name: Quasar, icon: quasar.svg }
+- { name: FastAPI, icon: fastapi.svg }
+- { name: Flask, icon: flask.svg }
+- { name: Spring Boot, icon: spring.svg }
+- { name: gRPC, icon: grpc.svg }
+- { name: GraphQL, icon: graphql.svg }
+- { name: Celery, icon: celery.svg }
+- { name: NSQ, fa: fa-layer-group }
+- { name: Redis, icon: redis.svg }
+- { name: MySQL, icon: mysql.svg }
+- { name: PostgreSQL, icon: postgresql.svg }
+- { name: MongoDB, icon: mongodb.svg }
+- { name: Elasticsearch, icon: elasticsearch.svg }
+- { name: Docker, icon: docker.svg }
+- { name: Kubernetes, icon: kubernetes.svg }
+- { name: GitHub Actions, icon: githubactions.svg }
+- { name: AWS, icon: amazonwebservices.svg }
+- { name: Google Cloud, icon: googlecloud.svg }
+- { name: OpenTelemetry, icon: opentelemetry.svg }
+- { name: Grafana, icon: grafana.svg }
+- { name: Prometheus, icon: prometheus.svg }
+- { name: MCP, fa: fa-plug }

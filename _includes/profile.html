@@ -1,38 +1,33 @@
-
-<div class="home">
-<div class="profile">
-  <div class="profile-picture">
-    <img src="./assets/img/logo.png" alt="{{ site.title }}" />
-  </div>
+{% assign me = site.data.about | first %}
+<section class="hero">
   <h1>{{ site.title }}</h1>
-
-  {% if site.resume %}
-  <div>
-    <button
-      onclick="downloadResume('{{ site.title }} - Resume', '{{ site.resume }}')"
-      class="download"
-    >
-      Check out my Resume!
-    </button>
+  <p class="hero__role">{{ site.role }}</p>
+  <p class="hero__tagline">
+    <span class="sr-only">{{ me.tagline }} {{ me.tagline_words | join: " " }}</span>
+    <span aria-hidden="true">{{ me.tagline }} <span class="hero__word" data-words="{{ me.tagline_words | join: '|' | escape }}">{{ me.tagline_words | first }}</span></span>
+  </p>
+  <div class="hero__buttons">
+    <a class="btn btn--filled" href="#projects">View work</a>
+    <a class="btn btn--outlined" href="#contact">Contact</a>
   </div>
-  {% endif %}
-  </div>
-  <div class="cube"></div>
-  <div class="cube"></div>
-  <div class="cube"></div>
-  <div class="cube"></div>
-  <div class="cube"></div>
-  <div class="cube"></div>
-</div>
+</section>
 
-{% if site.resume %}
-<script>
-  const downloadResume = (name, url) => {
-    var link = document.createElement("a");
-    link.href = url;
-    link.download = `${name}.pdf`;
-    link.dispatchEvent(new MouseEvent("click"));
-    link.remove();
-  };
-</script>
-{% endif %}
+<section class="container" id="about">
+  <div class="showcase">
+    <div class="showcase__portrait">
+      <img src="{{ '/assets/img/portrait.jpg' | relative_url }}" alt="Illustrated portrait of {{ site.title }} working at a desk" width="560" height="560">
+    </div>
+    <div class="showcase__body">
+      <h2>About me</h2>
+      <p>{{ me.bio1 }}</p>
+      <ul class="showcase__meta">
+        {% if me.location %}<li><i class="fa-solid fa-location-dot" aria-hidden="true"></i>{{ me.location }}</li>{% endif %}
+        <li><i class="fa-solid fa-envelope" aria-hidden="true"></i><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+        {% if me.funfact %}<li><i class="fa-solid fa-face-smile" aria-hidden="true"></i>{{ me.funfact }}</li>{% endif %}
+      </ul>
+      {% if site.resume %}
+      <a class="btn btn--pill" href="{{ site.resume | relative_url }}" download="{{ site.title }} - Resume.pdf"><i class="fa-solid fa-download" aria-hidden="true"></i>Download resume</a>
+      {% endif %}
+    </div>
+  </div>
+</section>

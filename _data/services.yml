@@ -1,0 +1,37 @@
+# icon: any Font Awesome 6 free icon name
+- title: Backend & Distributed Systems
+  icon: fa-server
+  summary: Designing concurrent services that stay available and reliable as traffic grows.
+  details:
+    - Microservices in Go, Python, Java and C#
+    - REST, gRPC and GraphQL APIs
+    - Event-driven messaging with NSQ
+    - Search and caching with Elasticsearch and Redis
+    - CI/CD and observability with OpenTelemetry and Grafana
+
+- title: AI & Agent Tooling
+  icon: fa-brain
+  summary: Putting LLMs to work, from recommendations to agents that help engineers.
+  details:
+    - LLM-powered recommendation engines
+    - Automated data-mining engines
+    - MCP servers with role-based access and audit logs
+    - Claude Code agent workflows for legacy services
+
+- title: Full-Stack Products
+  icon: fa-code
+  summary: Taking products from architecture to launch, front end included.
+  details:
+    - Vue.js, React and Angular front ends
+    - FastAPI and Spring Boot back ends
+    - MySQL, PostgreSQL and MongoDB
+    - Responsive apps with the Quasar Framework
+
+- title: Enterprise Integration
+  icon: fa-network-wired
+  summary: Connecting complex systems so information moves between them cleanly.
+  details:
+    - eSIM provisioning and billing systems
+    - IPND regulatory submissions in Australia
+    - DICOM medical imaging and HL7 health data
+    - Solutions for banking and manufacturing clients

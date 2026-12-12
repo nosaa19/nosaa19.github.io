@@ -1,7 +1,6 @@
 - title: Coffee Mobile
   event: E.Tel Communications
   date: "2024 – 2026"
-  page-name: project
   external_link: https://www.coffeemobile.au
   image: coffee-mobile.jpg
   tags: [Python, FastAPI, PostgreSQL, Celery]
@@ -14,7 +13,6 @@
 - title: Travel eSIM
   event: E.Tel Communications
   date: "2024 – 2026"
-  page-name: project
   external_link: https://apply.etel.com.au/travelesim
   image: travel-esim.jpg
   tags: [Python, Flask, Celery, Redis, MySQL]
@@ -27,7 +25,6 @@
 - title: MazeMind Arena
   event: Personal project · In development
   date: "2026 – Present"
-  page-name: project
   github: https://github.com/nosaa19/mazemind-arena
   external_link: https://mazemind.naufal-sa.id
   image: mazemind-arena.jpg

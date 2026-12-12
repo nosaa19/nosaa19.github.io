@@ -26,7 +26,6 @@ This is a Jekyll website template designed for Pre Fellowship Fellows. This will
 │   ├── css                     # Configure your UI Colors
 │   ├── img                     # Configurable and stored images
 │   └── js                      # theme, menu and animations
-├── projects                    # Cards container project section
 ├── _config.yml                 # Configure your information
 ├── .gitignore
 ├── .ruby-version
@@ -101,29 +100,6 @@ Recommendation example.
   author: Robbie
   text: Top Zoom Host
   date: Summer 2021
-```
-## Add project posts
-
-1. Make a new `.md` file inside of `projects`.
-2. Add the header to your markdown file (see below) and change the title to the name of your blog post.
-3. Write your project page! Can be a README from GitHub or your Devpost page.
-4. Add the `page-name` field to your `projects.yml` (see below).
-
-Top of post markdown file post.
-```
----
-title: Project
-layout: page
----
-```
-
-`projects.yml` with the `page-name` field.
-
-```yaml
-- title: Machine Learning Project
-  event: MLH Fellowship Pre Fellowship - Batch 3.5
-  date: Summer 2021
-  page-name: project
 ```
 
 ## Add your Resume

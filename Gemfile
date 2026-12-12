@@ -1,12 +1,14 @@
 source "https://rubygems.org"
-gem "jekyll", "~> 4.1.1"
 
-platforms :mingw, :x64_mingw, :mswin, :jruby do
-  gem "tzinfo", "~> 1.2"
+# Same Jekyll and plugin versions that GitHub Pages builds the live site with:
+# https://pages.github.com/versions/
+gem "github-pages", "~> 232", group: :jekyll_plugins
+
+# No longer bundled with Ruby 3, needed by `jekyll serve`
+gem "webrick", "~> 1.8"
+
+platforms :windows, :jruby do
   gem "tzinfo-data"
 end
 
-gem "wdm", "~> 0.1.1", :platforms => [:mingw, :x64_mingw, :mswin]
-
-
-gem "webrick", "~> 1.7"
+gem "wdm", "~> 0.1", platforms: [:windows]
